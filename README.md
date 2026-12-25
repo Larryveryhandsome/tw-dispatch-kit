@@ -1,3 +1,11 @@
+<!-- 門面開始 -->
+<p align="center"><a href="#畫面"><img src="docs/cover.webp" alt="到府清潔派工系統：從估價到月底對帳，一套走完" width="100%"></a></p>
+
+<p align="center"><a href="#畫面"><img alt="先看畫面" src="https://img.shields.io/badge/%E2%96%B6%20%E5%85%88%E7%9C%8B%E7%95%AB%E9%9D%A2-0f7a5c?style=for-the-badge"></a> <a href="https://line.me/ti/p/xzHT2IywOM"><img alt="加 LINE 問" src="https://img.shields.io/badge/%F0%9F%92%AC%20%E5%8A%A0%20LINE%20%E5%95%8F%E6%9E%97%E5%85%B6%E8%A1%9E-06C755?style=for-the-badge"></a> <a href="LICENSE"><img alt="Apache-2.0 授權" src="https://img.shields.io/badge/%E5%85%8D%E8%B2%BB%E9%96%8B%E6%BA%90%20Apache_2.0-5d667a?style=for-the-badge"></a></p>
+
+<p align="center"><sub>Quotes, e-signatures, dispatch, mobile check-in and monthly settlement for cleaning teams.</sub></p>
+<!-- 門面結束 -->
+
 # tw-dispatch-kit｜到府清潔接單派工系統
 
 給到府清潔、家事服務、民宿清潔團隊用的營運系統：**線上估價 → 正式報價單 → 客人線上簽收 → 派工 → 夥伴手機打卡拍照 → 月底對帳與薪資結算**，一套 Python 程式全部包辦，不用再靠 LINE 群組跟 Excel 硬撐。
@@ -14,6 +22,14 @@
 > ⚠️ 原則上本專案只是工具範本，不構成法律意見。實際營運請自行確認《個人資料保護法》、《勞動基準法》（夥伴是承攬或僱傭）、消費者保護與電子簽章等規定；報價單與合約條款請交專業人士審閱。
 
 ---
+
+<!-- 畫面開始 -->
+## 畫面
+
+<table><tr><td width="76%"><img src="docs/shot-desktop.webp" alt="電腦版畫面"></td><td width="24%"><img src="docs/shot-mobile.webp" alt="手機版畫面"></td></tr></table>
+
+<sub>畫面裡的店名、人名、地址、電話都是示範資料。</sub>
+<!-- 畫面結束 -->
 
 ## 5 分鐘看示範（全部假資料、不連網）
 
